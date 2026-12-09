@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chọn trước khi tạo ứng viên, trong khoảng cho phép của BENCHMARK: `min_net_gain = 4` (b − c ≥ 4 trên 40 cặp val, tương đương +10 pp — mức tăng ròng đủ rõ để không phải nhiễu đo); `max_broken = 2` (cho phép tăng ròng che nhiều nhất 2 bài bị làm hỏng); `max_token_increase_pct = 20` (chặn cách "cải thiện" bằng cách nhồi context); `require_significance = false`, `alpha = 0.10` (vẫn báo p và CI nhưng không loại ứng viên chỉ vì p; 40 cặp là mẫu nhỏ nên p rất dễ vượt 0.05); các ngưỡng cố định giữ nguyên: `max_protected_broken = 0`, `max_critical = 0`, `smoke_required = 3`. PREREG được khóa trước khi có ứng viên và không sửa sau khi chạy val. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
